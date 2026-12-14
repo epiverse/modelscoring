@@ -1,5 +1,5 @@
 # modelscoring
-Task specific applicability scoring for embedding models
+Task specific applicability scoring for embedding models. Live at https://epiverse.github.io/modelscoring/
 
 # Data format
 The uploaded data must be a JSON file with the following format:
